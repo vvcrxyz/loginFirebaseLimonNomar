@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "963983241579",
+    "project_id": "aplicacionesmoviles-33733",
+    "storage_bucket": "aplicacionesmoviles-33733.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:963983241579:android:3ee590bd804e2a3bcd9c2e",
+        "android_client_info": {
+          "package_name": "com.example.loginfirebaselimonnomar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7suCX33crDGI0IM_i1CnZJ_IjYV1pPz4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
